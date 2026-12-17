@@ -21,7 +21,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - name: Legion Runner (egress audit + eBPF)
-        uses: Wraith-security/Legion_runner@832da38af3e3386c8e946f94cc3ec8c8c946455c # v1.2.4
+        uses: Wraith-security/Legion_runner@74ff7b727c48df1f663a9a9eab9f1255ce2db870 # v1.3.0
         with:
           egress-policy: audit
           ebpf: auto
