@@ -8,6 +8,10 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+    # Wait 7 days after a release before suggesting it, so a hijacked
+    # release has time to get caught and pulled first.
+    cooldown:
+      default-days: 7
   - package-ecosystem: npm
     directory: /
     schedule:
@@ -15,3 +19,7 @@ updates:
      groups:
        actions:
          patterns: ["*"]
+    # Wait 7 days after a release before suggesting it, so a hijacked
+    # release has time to get caught and pulled first.
+    cooldown:
+      default-days: 7
